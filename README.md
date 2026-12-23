@@ -2,7 +2,9 @@
 
 # ALLFATHER
 
-`AI STUDENT` · `SOFTWARE DEVELOPER`
+`AI STUDENT` · `SOFTWARE DEVELOPER` · `LOCAL AI ENTHUSIAST`
+
+Learning, building, and experimenting with software and intelligent systems.
 
 </div>
 
