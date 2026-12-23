@@ -2,9 +2,11 @@
 
 # ALLFATHER
 
-`AI STUDENT` · `SOFTWARE DEVELOPER` · `LOCAL AI ENTHUSIAST`
+`AI STUDENT` · `SOFTWARE DEVELOPER`
 
-Learning, building, and experimenting with software and intelligent systems.
+Building software, exploring AI, and learning how systems work under the hood.
+
+[GitHub](https://github.com/allfather-space) · [Website](https://allfather.space)
 
 </div>
 
@@ -12,9 +14,9 @@ Learning, building, and experimenting with software and intelligent systems.
 
 ## `01` — PROFILE
 
-I'm an Artificial Intelligence student interested in the engineering behind software and intelligent systems.
+I'm an Artificial Intelligence student interested in software engineering and intelligent systems.
 
-I learn by building projects, testing ideas, debugging problems, and exploring how things work under the hood. My current interests include local language models, AI-powered developer tools, and practical software development.
+I learn by building projects, experimenting with tools, debugging problems, and understanding how software works internally. My main interests include local language models, AI-powered developer tools, computer vision, and practical application development.
 
 ## `02` — TECH STACK
 
@@ -22,12 +24,13 @@ I learn by building projects, testing ideas, debugging problems, and exploring h
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp" alt="Python and C++" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
 </p>
 
 ### Tools & Environments
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows" alt="Git, GitHub, VS Code, Linux, and Windows" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows&theme=dark" alt="Git, GitHub, VS Code, Linux, and Windows" />
 </p>
 
 ### AI & Development
@@ -36,21 +39,20 @@ I learn by building projects, testing ideas, debugging problems, and exploring h
 
 ## `03` — AREAS OF FOCUS
 
-- **Artificial Intelligence** — machine learning, computer vision, and language model experimentation.
-- **Local AI** — running local models and exploring practical AI workflows and coding agents.
-- **Software Development** — Python, C++, application structure, and developer utilities.
-- **Systems & Performance** — debugging, optimization, and understanding how software works internally.
+- **Artificial Intelligence**: machine learning, computer vision, and language model experimentation.
+- **Local AI**: running language models locally and exploring agentic coding workflows.
+- **Software Development**: Python, C++, C#, application architecture, and developer tools.
+- **Systems & Performance**: debugging, optimization, and understanding software internals.
 
 ## `04` — CURRENT DIRECTION
 
-Exploring how to build useful AI workflows locally and create software tools around them. I'm focused on improving my engineering skills through hands-on projects and continuous experimentation.
+Exploring how to build useful AI workflows locally and create software tools around them. Focused on improving my engineering skills through hands-on projects and continuous experimentation.
 
 ## `05` — GITHUB
 
 <div align="center">
-  <!-- Replace YOUR_GITHUB_USERNAME with your GitHub username in both image URLs. -->
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=allfather-space&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="AllFather's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allfather-space&layout=compact&hide_border=true&theme=github_dark" alt="AllFather's most used languages" />
 </div>
 
 ---
