@@ -23,8 +23,7 @@ I learn by building projects, experimenting with tools, debugging problems, and 
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp" alt="Python and C++" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,cs&theme=dark" alt="Python, C++, and C#" />
 </p>
 
 ### Tools & Environments
